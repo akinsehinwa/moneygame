@@ -36,5 +36,6 @@
     ],
     "one_week_left_review": "2026-12-24",
     "final": "2026-12-31"
-  }
+  },
+  "status": "PAUSED 2026-11-22 by the organizer: all three tasks disabled (not deleted). Re-enable with update_trigger enabled=true."
 }

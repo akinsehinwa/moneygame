@@ -39,3 +39,4 @@
 2026-11-19 16:15:01 EST | FILL #14 BUY 0.4929 TNA @ 49.1300 at 2026-11-19 12:40 ET ($24.22)
 2026-11-20 16:14:30 EST | EXIT #11 SELL 0.1915 UPRO @ 106.6000 (stop) at 2026-11-20 14:30 ET | P&L $-4.08
 2026-11-20 16:14:30 EST | EXIT #12 SELL 0.1604 NVDA @ 125.0000 (stop) at 2026-11-20 15:55 ET | P&L $-4.44
+2026-11-22 02:47:15 EST | PAUSE: testing paused by the organizer. Scheduled runs disabled. Open positions APP #13 and TNA #14 keep their stops; on resume, 'update' replays every bar since the pause.
