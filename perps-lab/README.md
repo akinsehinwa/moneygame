@@ -1,5 +1,11 @@
 # perps-lab: a research lab for crypto perp strategies
 
+> **PAUSED on 2026-12-23 at the user's request.** No scheduled tasks are active for this project (weekly tickets,
+> check-ins and shadow updates are disabled; the one-month report has run). Latest status: LEDGER.md (bottom) and the
+> 2026-12-23 forward results. To resume: re-download data (`python3 fetch.py && python3 fetch_metrics.py &&
+> python3 fetch_metrics4h.py`), then replay with `python3 shadow.py update`, `python3 studies/cf1d_forward.py`,
+> `python3 studies/batch3_forward.py`.
+
 A self-contained workspace for **finding strategies that are profitable after costs** on 72 USDT-margined
 perpetuals (Binance USDT-M data). It doesn't place orders or generate tickets. A strategy leaves this lab only
 after it passes the pipeline below, and then you decide where it goes.
