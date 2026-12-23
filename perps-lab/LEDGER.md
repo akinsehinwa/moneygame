@@ -255,3 +255,15 @@ Scans at the 4H closes of 08:00 and 20:00 SGT, all 72 coins, 4H bars, ATR(14, 4H
 fill, both periods. A detector (x side) is useful only if avg R > 0 in both periods; per-state cells reported for
 context, not used to pick (would be data-mined). 3 detectors x 2 sides = 6 tested legs.
 | 2026-11-21 | Shortlist detectors (results/2026-11-21-shortlist-detectors.md) | 6 legs | (1) Flagged coins do NOT move more over the next 24h than unflagged ones in ATR terms (median 2.20 vs 2.24 ATR; COIL 2.44, DISP 2.90, SWING50 2.07). (2) Mechanical trades at the levels: COIL breakouts +0.17 / +0.04R old but -0.02 / -0.30R last 12m (recent breakouts fake out, longs especially); DISP pullbacks mixed (-0.28 / +0.13 old, +0.01 / -0.08 12m); SWING50 short +0.018 / +0.091 (only leg positive in both, small), SWING50 long +0.033 / -0.031. Context only: swing longs +0.21R when BTC is UP, -0.17R when DOWN | No setup has a reliable mechanical edge. A shortlist would be attention management + BTC context, with the edge coming from the trader's discretion |
+
+### 2026-12-23: one-month forward results (batch replay, data through 2026-12-21; December funding not yet archived = 0)
+| date | test | forward result | backtest | verdict |
+|---|---|---|---|---|
+| 2026-12-23 | MOM (weekly basket) | +0.1% since 2026-11-23, Sharpe 0.17, max DD -5.1% | Sharpe 0.71 / 1.12 | in line with a weak edge; keep paper |
+| 2026-12-23 | SECTOR (weekly basket) | +2.5%, Sharpe 2.32, max DD -2.8% | Sharpe 0.83 / 1.32 | better than backtest (one month: noise); keep paper |
+| 2026-12-23 | CROWDFADE (weekly basket) | -4.8%, max DD -10.6% (one week -8.0%, week of the WLFI -53% crash) | Sharpe 0.92 / 1.85 | worse than backtest; keep paper, watch |
+| 2026-12-23 | COMBO4 (prop version, 2+2) | 16 closed positions, +1.24R total, +0.08R average | about +0.06R | in line |
+| 2026-12-23 | CF1D shorts | 14 trades, +0.006R average, 50% win, +0.08R total (+$41 at 1% on 50K), worst -1.02R | +0.072 / +0.089R, 57% | ~zero, below backtest, just under 15 trades: keep paper one more month per the rule; no case for the 5th slot |
+| 2026-12-23 | OUTSIDE-day rule | 2 events: -4.24%, +2.71% (avg -0.77%) | +1.15% per event | far too few events for a verdict |
+| 2026-12-23 | OI-follow (data-suggested) | -2.56% over 30 days | none (unproven) | negative so far |
+Data note: TradingView's BINANCE:LITUSDT.P quoted ~0.08 on 2026-11-21 while Binance's archive LITUSDT traded ~2.3-2.9 (different asset behind the TV symbol). Live tickets would need a price cross-check per coin before any live use. WLFI's -53% on 2026-11-28 is real (70x volume).
